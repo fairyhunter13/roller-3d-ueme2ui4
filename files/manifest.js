@@ -1,0 +1,1 @@
+window.ROLLER_FILES=[{"name":"roller-S-maker-ID.zip","bytes":4835242},{"name":"roller-S-maker-ZH.zip","bytes":4561688},{"name":"roller-S-pack-EN-ID.pdf","bytes":4859915},{"name":"roller-S-pack-EN-ZH.pdf","bytes":4651906},{"name":"roller-S-assembly.step","bytes":331332},{"name":"roller-S.step","bytes":91377},{"name":"tube-S.step","bytes":27240}];
