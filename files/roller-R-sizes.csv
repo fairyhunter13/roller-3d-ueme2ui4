@@ -14,7 +14,7 @@ S,Flat strip width,Lebar bagian rata,平直段宽度,6.69,0.3,-0.3,,"calculated,
 step_end,End of the flat strip from the end face,Ujung bagian rata dari muka ujung,平直段终点到端面距离,14.12,0.3,-0.3,,calculated
 J,Hole through the body,Lubang tembus badan,本体通孔直径,14,,,ISO 2768-m,chosen
 pocket,Bearing pocket diameter,Diameter lubang bearing,轴承孔直径,21.87,0.05,0,,chosen
-tube,Steel tube length,Panjang pipa baja,钢隔套长度,33.55,0.10,0,,calculated
+tube,Spacer tube length,Panjang pipa spacer,隔套长度,33.55,0.10,0,,calculated
 proud,Bearing stands out of the nylon,Bearing menonjol dari nilon,轴承高出尼龙端面,0.6,0.3,-0.3,,calculated
 floor,Distance between the pocket floors,Jarak antara dua dasar lubang,两孔底距离,33.40,0,-0.2,,chosen
 pocket_depth,Pocket depth,Kedalaman lubang bearing,轴承孔深度,6.5,,,"reference: equal on both sides, set by the floor distance 33.40 0/-0.2",calculated
@@ -25,7 +25,6 @@ rim_outer_edge_r,Rounding between rim and bevel,Pembulatan antara flange dan bev
 end_face_edge_r,Rounding between bevel and end face,Pembulatan antara bevel dan muka ujung,斜面与端面间圆角,0.3,,,ISO 2768-m,read from pictures
 pocket_corner_r,"Radius at the pocket floor, maximum","Radius dasar lubang, maksimal",孔底圆角（最大）,0.3,,,max,chosen
 lead_in,"Chamfer at the pocket mouth, 45°","Chamfer mulut lubang, 45°",孔口导向倒角 45°,0.3,,,ISO 2768-m,chosen
-tube_od,Steel tube outside diameter,Diameter luar pipa baja,钢隔套外径,11,0,-0.1,,chosen
-tube_id,Steel tube inside diameter,Diameter dalam pipa baja,钢隔套内径,8.2,0.1,0,,chosen
-tube_end,Steel tube end diameter,Diameter ujung pipa baja,钢隔套端部外径,10.4,0,-0.1,,chosen
+tube_od,Spacer tube outside diameter,Diameter luar pipa spacer,隔套外径,11,0,-0.1,,chosen
+tube_id,Spacer tube inside diameter,Diameter dalam pipa spacer,隔套内径,8.2,0.1,0,,chosen
 ring,Wall from pocket corner to rim root,Tebal dinding dari sudut lubang ke akar flange,孔角到法兰根部壁厚,2.8,,,reference,calculated
